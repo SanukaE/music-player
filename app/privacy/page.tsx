@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = "November 17, 2026";
+  const lastUpdated = "November 30, 2026";
 
   return (
     <div className="min-h-screen flex flex-col bg-[#09090B] text-zinc-100">
@@ -151,13 +151,13 @@ export default function PrivacyPolicyPage() {
             <ul className="list-disc pl-5 space-y-1.5 text-zinc-400">
               <li>
                 <strong className="text-zinc-200">
-                  Temporary Upload & yt-dlp Files:
+                  In-Memory MP3 Verification:
                 </strong>{" "}
-                When you add a new song via URL or MP3 upload, the audio file is
-                temporarily written to the server&apos;s OS temp directory
-                solely to verify its size (&le; 5 MB) and run our virus and
-                magic-byte security scan. The temporary server file is deleted
-                immediately after the scan and Appwrite upload complete.
+                When you upload a new <code>.mp3</code> file, the audio buffer
+                is inspected in memory solely to verify its size (&le; 5 MB) and
+                run our magic-byte and virus security checks before being saved
+                to Appwrite Storage. Rejected files are discarded immediately
+                and never stored.
               </li>
               <li>
                 <strong className="text-zinc-200">

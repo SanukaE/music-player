@@ -84,14 +84,14 @@ export async function sendWelcomeEmail(toEmail: string, username: string) {
         Hey ${username}, your studio is ready!
       </h1>
       <p style="margin:0 0 16px 0;font-size:14px;line-height:1.6;color:#A1A1AA;">
-        Thanks for joining <strong style="color:#F4F4F5;">Music Player</strong>. You can now curate up to 25 songs per album, upload tracks via URL or MP3, and share your albums anywhere using a unique UUID.
+        Thanks for joining <strong style="color:#F4F4F5;">Music Player</strong>. You can now curate up to 25 songs per album, upload tracks via an MP3 file, and share your albums anywhere using a unique UUID.
       </p>
 
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:24px 0;background-color:#09090B;border:1px solid #27272A;border-radius:14px;padding:18px;">
         <tr>
           <td style="font-size:13px;color:#D4D4D8;line-height:1.7;">
             <strong style="color:#34D399;">Quick Start:</strong><br/>
-            1. Search our server catalog or add songs via URL / MP3.<br/>
+            1. Search our server catalog or add songs via a MP3 file.<br/>
             2. Build your tracklist (up to 25 songs) and set it to Public or Private.<br/>
             3. Copy your Album UUID to share with friends or encode onto an NFC disc.
           </td>

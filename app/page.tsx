@@ -10,9 +10,8 @@ import {
   Image as ImageIcon,
   Lock,
   Globe,
-  Link2,
+  Upload,
   Play,
-  Sparkles,
   ArrowRight,
   Music,
   User,
@@ -377,21 +376,25 @@ export default function HomePage() {
                     STEP 02
                   </span>
                   <h3 className="text-xl sm:text-2xl font-bold text-white">
-                    Add songs to your album by URL
+                    Pick from the library or upload MP3 tracks
                   </h3>
                   <p className="mt-2.5 text-zinc-400 text-sm sm:text-base leading-relaxed">
-                    No bulky file uploads required. Simply paste a song URL to
-                    pull track metadata straight into your album tracklist and
-                    arrange the order however you like.
+                    Search our server catalog to add existing songs in one
+                    click, or upload your own{" "}
+                    <span className="text-zinc-200 font-medium">.mp3</span>{" "}
+                    audio files (up to 5 MB) straight into your album tracklist.
                   </p>
                 </div>
 
                 {/* Mini UI Preview */}
                 <div className="w-full md:w-72 shrink-0 rounded-xl bg-zinc-950 border border-zinc-800 p-4 space-y-2.5">
-                  <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-400 truncate">
-                    <Link2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                    <span className="truncate">
-                      https://music.app/track/049a
+                  <div className="flex items-center justify-between px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-800 text-xs text-zinc-300">
+                    <div className="flex items-center gap-2 truncate">
+                      <Upload className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                      <span className="truncate">midnight-drive.mp3</span>
+                    </div>
+                    <span className="text-[11px] font-mono text-emerald-400 shrink-0">
+                      3.8 MB
                     </span>
                   </div>
                   <div className="flex items-center justify-between px-3 py-2 rounded-lg bg-zinc-900/50 border border-zinc-800/60">

@@ -14,11 +14,11 @@ import {
 export const metadata: Metadata = {
   title: "Terms of Service — Music Player",
   description:
-    "Terms of Service governing account creation, audio uploads, album UUID sharing, and platform usage on Music Player.",
+    "Terms of Service governing account creation, MP3 audio uploads, album UUID sharing, and platform usage on Music Player.",
 };
 
 export default function TermsOfServicePage() {
-  const lastUpdated = "November 17, 2026";
+  const lastUpdated = "November 30, 2026";
 
   return (
     <div className="min-h-screen flex flex-col bg-[#09090B] text-zinc-100">
@@ -73,7 +73,7 @@ export default function TermsOfServicePage() {
             </p>
             <p className="mt-4 text-sm text-zinc-300 leading-relaxed">
               Welcome to <strong>Music Player</strong>. By registering an
-              account, searching our catalog, uploading audio tracks, or
+              account, searching our catalog, uploading MP3 audio tracks, or
               creating and sharing albums via UUID, you agree to be bound by
               these Terms of Service.
             </p>
@@ -114,22 +114,22 @@ export default function TermsOfServicePage() {
             <div className="flex items-center gap-2.5">
               <Music className="w-5 h-5 text-emerald-400 shrink-0" />
               <h2 className="text-lg font-bold text-white">
-                2. Song Uploads, URLs & Shared Server Library
+                2. MP3 Song Uploads & Shared Server Library
               </h2>
             </div>
             <p>
               Music Player maintains a centralized audio database and storage
               bucket powered by Appwrite so songs do not need to be uploaded
               multiple times. When adding a song that is not yet in our library,
-              you may either upload an <code>.mp3</code> file directly or
-              provide a source URL (processed server-side via{" "}
-              <code>yt-dlp</code>).
+              you may upload an <code>.mp3</code> audio file directly from your
+              device.
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-zinc-400">
               <li>
                 <strong className="text-zinc-200">File Restrictions:</strong>{" "}
-                All uploaded or extracted audio files must be genuine MP3 audio
-                files and may not exceed <strong>5 MB</strong> per track.
+                All uploaded audio files must be genuine MP3 audio files (
+                <code>.mp3</code> / <code>audio/mpeg</code>) and may not exceed{" "}
+                <strong>5 MB</strong> per track.
               </li>
               <li>
                 <strong className="text-zinc-200">
@@ -145,9 +145,9 @@ export default function TermsOfServicePage() {
                   Rights & Responsibility:
                 </strong>{" "}
                 You represent and warrant that you have the necessary rights or
-                permission to upload or submit any audio file or URL you add to
-                the platform, and that your submissions do not infringe upon any
-                third-party intellectual property rights.
+                permission to upload any MP3 file you submit to the platform,
+                and that your uploads do not infringe upon any third-party
+                intellectual property rights.
               </li>
             </ul>
           </section>
@@ -161,10 +161,10 @@ export default function TermsOfServicePage() {
               </h2>
             </div>
             <p>
-              Every file uploaded directly or downloaded via URL undergoes
-              automated security and magic-byte inspection (including executable
-              header rejection and antivirus signature checks) before being
-              saved to Appwrite Storage.
+              Every uploaded MP3 file undergoes automated security and
+              magic-byte inspection (including executable header rejection and
+              antivirus signature checks) before being saved to Appwrite
+              Storage.
             </p>
             <p className="text-zinc-400">
               You agree not to upload disguised executables (e.g., PE/EXE, ELF,
