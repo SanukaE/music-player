@@ -303,7 +303,7 @@ export default function CreateAlbumPage() {
       setSongFile(null);
       setShowAddSongForm(false);
       setUploadSuccess(
-        `"${createdSong.title}" passed the security scan, was saved to Appwrite, and added to your draft album!`,
+        `"${createdSong.title}" passed the security scan, was saved to our servers, and added to your draft album!`,
       );
     } catch {
       setUploadError("Network error while uploading song. Please try again.");
@@ -441,7 +441,7 @@ export default function CreateAlbumPage() {
                 </h2>
                 <p className="text-xs text-zinc-400 mb-4">
                   Search by song title or artist to check if it&apos;s already
-                  saved on our Appwrite servers.
+                  saved on our servers.
                 </p>
 
                 <form onSubmit={handleSearchSongs} className="flex gap-2">
@@ -607,8 +607,7 @@ export default function CreateAlbumPage() {
                         Upload a New Song
                       </h2>
                       <p className="text-xs text-zinc-400">
-                        Saved to Appwrite Storage and indexed in the Songs
-                        database.
+                        Saved to our servers and indexed in the Songs database.
                       </p>
                     </div>
                     <button
